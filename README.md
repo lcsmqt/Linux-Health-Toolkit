@@ -39,8 +39,8 @@ Administradores de sistemas e equipes de TI precisam de visibilidade rápida sob
 ## Instalação
 
 ```bash
-git clone https://github.com/lcsmqt/linux-system-health-toolkit.git
-cd linux-system-health-toolkit
+git clone https://github.com/lcsmqt/Linux-Health-Toolkit.git
+cd Linux-Health-Toolkit
 python -m venv .venv
 source .venv/bin/activate  # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
@@ -88,7 +88,7 @@ pytest -v
 ## Estrutura do Projeto
 
 ```
-linux-system-health-toolkit/
+Linux-Health-Toolkit/
 ├── src/
 │   ├── collectors/     # Coletores de métricas
 │   ├── reports/        # Geradores de relatório
