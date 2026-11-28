@@ -125,3 +125,20 @@ Este projeto demonstra coleta de métricas de SO, parsing de logs, geração de 
 
 Lucas Mesquita  
 GitHub: https://github.com/lcsmqt
+
+## Últimas atualizações
+
+<!-- UPDATES:START -->
+- `2026-11-28` — fix: script de atualização do README e branches do workflow
+- `2026-11-28` — docs: README completo e atualização automática das últimas mudanças
+- `2026-10-21` — docs: corrige URL de clone e nome da pasta no README
+- `2026-10-02` — Ordena os imports do teste de relatorio.
+- `2026-10-02` — Corrige o lint e passa a versionar os geradores de relatorio.
+- `2026-09-18` — fix: remove lixo binario (UTF-16) no final do README e padroniza titulo para H1
+- `2026-09-18` — fix: corrige LICENSE e bug de regex na extracao de usuario/origem em auth.py
+- `2026-09-16` — Modify project title header and fix encoding
+- `2026-09-16` — first commit
+- `2026-09-16` — Primeiro commit
+<!-- UPDATES:END -->
+
+_Esta lista é atualizada automaticamente a cada push na branch principal._
