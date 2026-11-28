@@ -125,3 +125,10 @@ Este projeto demonstra coleta de métricas de SO, parsing de logs, geração de 
 
 Lucas Mesquita  
 GitHub: https://github.com/lcsmqt
+
+## Últimas atualizações
+
+<!-- UPDATES:START -->
+<!-- UPDATES:END -->
+
+_Esta lista é atualizada automaticamente a cada push na branch principal._
